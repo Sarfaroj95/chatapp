@@ -32,7 +32,7 @@ app.use("/api/v1/user/", UserRouter);
 // });
 
 app.get("/test", function (req, res) {
-  res.send("App is running properly...");
+  res.send("App is running properly... Dec 2026");
 });
 
 app.get("/wow", function (req, res) {
